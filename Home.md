@@ -4,9 +4,14 @@
 # Should I use a Finite State Machine (FSM)?
 Definitely Yes! ;-)
 
-If you know nothing about FSM, please have look on these following links :
+If you know nothing about FSM, these following links may help to fix that:
 * [http://en.wikipedia.org/wiki/Finite-state_machine](http://en.wikipedia.org/wiki/Finite-state_machine)
-*
+* [http://en.wikipedia.org/wiki/UML_state_machine](http://en.wikipedia.org/wiki/UML_state_machine) - UML State machine
+* [https://engineering.purdue.edu/ece362/Refs/Pld/pal_state.pdf](https://engineering.purdue.edu/ece362/Refs/Pld/pal_state.pdf) - State Machine Design
+* [http://www.ibm.com/developerworks/library/wa-finitemach1/](http://www.ibm.com/developerworks/library/wa-finitemach1/) - how to design a widget with a FSM
+* [http://www.objectmentor.com/resources/articles/umlfsm.pdf](http://www.objectmentor.com/resources/articles/umlfsm.pdf) - UML Tutorial: Finite State Machines
+* [http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript(http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript)]: compare different approach to design asynchronous behaviour, ending with the use of a FSM.
+* [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/) - draw your FSM
 
 # Nothing works :-(
 
@@ -32,3 +37,7 @@ The log may not be enough detailed then you can set the log level detail with th
 
 `$('#myButton').iFSM(aFSMDefinition,{debug:true,LogLevel:3}); ` 
 
+## Is there an defined "id" for the DOM objects linked to an iFSM?
+If not, the FSM may have curious behaviour...
+So have a look to verify that you set the id as:
+`<button **id="myButton"**>Click Me</button>`
