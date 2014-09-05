@@ -10,7 +10,7 @@ If you know nothing about FSM, these following links may help to fix that:
 * [https://engineering.purdue.edu/ece362/Refs/Pld/pal_state.pdf](https://engineering.purdue.edu/ece362/Refs/Pld/pal_state.pdf) - State Machine Design
 * [http://www.ibm.com/developerworks/library/wa-finitemach1/](http://www.ibm.com/developerworks/library/wa-finitemach1/) - how to design a widget with a FSM
 * [http://www.objectmentor.com/resources/articles/umlfsm.pdf](http://www.objectmentor.com/resources/articles/umlfsm.pdf) - UML Tutorial: Finite State Machines
-* [http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript(http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript)]: compare different approach to design asynchronous behaviour, ending with the use of a FSM.
+* [http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript](http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript): compare different approach to design asynchronous behaviour, ending with the use of a FSM.
 * [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/) - draw your FSM
 
 # Nothing works :-(
