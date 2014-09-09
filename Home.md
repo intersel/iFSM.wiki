@@ -7,6 +7,7 @@ Definitely Yes! ;-)
 If you know nothing about FSM, these following links may help to fix that:
 * [http://en.wikipedia.org/wiki/Finite-state_machine](http://en.wikipedia.org/wiki/Finite-state_machine)
 * [http://en.wikipedia.org/wiki/UML_state_machine](http://en.wikipedia.org/wiki/UML_state_machine) - UML State machine
+* [http://www.bennadel.com/blog/2242-treating-user-interface-ui-widgets-like-finite-state-machines.htm](http://www.bennadel.com/blog/2242-treating-user-interface-ui-widgets-like-finite-state-machines.htm) - a good explanation on using state machine to manage UI interface
 * [https://engineering.purdue.edu/ece362/Refs/Pld/pal_state.pdf](https://engineering.purdue.edu/ece362/Refs/Pld/pal_state.pdf) - State Machine Design
 * [http://www.ibm.com/developerworks/library/wa-finitemach1/](http://www.ibm.com/developerworks/library/wa-finitemach1/) - how to design a widget with a FSM
 * [http://www.objectmentor.com/resources/articles/umlfsm.pdf](http://www.objectmentor.com/resources/articles/umlfsm.pdf) - UML Tutorial: Finite State Machines
