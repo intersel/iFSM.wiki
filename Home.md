@@ -18,8 +18,7 @@ If you know nothing about FSM, these following links may help you to better unde
 * [https://engineering.purdue.edu/ece362/Refs/Pld/pal_state.pdf](https://engineering.purdue.edu/ece362/Refs/Pld/pal_state.pdf) - State Machine Design
 * [http://www.ibm.com/developerworks/library/wa-finitemach1/](http://www.ibm.com/developerworks/library/wa-finitemach1/) - how to design a widget with a FSM
 * [http://www.objectmentor.com/resources/articles/umlfsm.pdf](http://www.objectmentor.com/resources/articles/umlfsm.pdf)
-* UML Tutorial: Finite State Machines](http://www.embedded.com/design/prototyping-and-development/4008247/A-crash-course-in-UML-state-machines-Part-1) - a crash course in UML state machines - Miro Samek
-* [http://www.embedded.com/design/prototyping-and-development/4008247/A-crash-course-in-UML-state-machines-Part-1)
+* [UML Tutorial: Finite State Machines](http://www.embedded.com/design/prototyping-and-development/4008247/A-crash-course-in-UML-state-machines-Part-1) - a crash course in UML state machines - Miro Samek
 * [http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript](http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript): compare different approach to design asynchronous behaviour, ending with the use of a FSM.
 * [http://www.amazon.fr/Constructing-User-Interface-Statecharts-Horrocks/dp/0201342782](http://www.amazon.fr/Constructing-User-Interface-Statecharts-Horrocks/dp/0201342782) - Constructing the User Interface with Statecharts - Ian Horrocks
 * [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/) - draw your FSM
