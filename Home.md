@@ -1,5 +1,10 @@
 **Welcome to the iFSM FAQ !**
 
+# Where is official help?
+The Official Help page is [there](https://github.com/intersel/iFSM/).
+
+# Where is official webpage?
+The Official Help page is [there](http://www.intersel.fr/ifsm-jquery-plugin-demos.html).
 
 # Should I use a Finite State Machine (FSM)?
 Definitely Yes! ;-)
@@ -22,6 +27,10 @@ If you know nothing about FSM, these following links may help you to better unde
 * [http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript](http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript): compare different approach to design asynchronous behaviour, ending with the use of a FSM.
 * [http://www.amazon.fr/Constructing-User-Interface-Statecharts-Horrocks/dp/0201342782](http://www.amazon.fr/Constructing-User-Interface-Statecharts-Horrocks/dp/0201342782) - Constructing the User Interface with Statecharts - Ian Horrocks
 * [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/) - draw your FSM
+
+# You use setTimeout feature... but can iFSM use requestAnimationFrame instead?
+
+Yes! Just include "jquery.dorequesttimeout.js" library instead of "jquery-dotimeout.js" library.
 
 # Nothing works :-(
 
