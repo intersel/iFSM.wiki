@@ -34,7 +34,7 @@ Yes! Just include "jquery.dorequesttimeout.js" library instead of "jquery-dotime
 
 # What is iFSM.compressed.js? 
 
-Actually, none, except that iFSM.compressed.js is the compressed version of iFSM.js. It has been compressed using the google utility : http://closure-compiler.appspot.com/home
+iFSM.compressed.js is the compressed version of iFSM.js. It has been compressed using the google utility : http://closure-compiler.appspot.com/home
 
 After compressing iFSM.js (47.8kb), the new footprint takes 13.6kb.
 
