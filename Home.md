@@ -66,7 +66,7 @@ The log may not be enough detailed then you can set the log level detail with th
 
 `$('#myButton').iFSM(aFSMDefinition,{debug:true,LogLevel:3}); ` 
 
-## Is there an defined "id" for the DOM objects linked to an iFSM?
+## Is there a defined "id" for the DOM objects linked to an iFSM?
 If not, the FSM may have curious behaviour...
 So have a look to verify that you set the id as:
 `<button **id="myButton"**>Click Me</button>`
