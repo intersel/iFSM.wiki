@@ -28,9 +28,19 @@ If you know nothing about FSM, these following links may help you to better unde
 * [http://www.amazon.fr/Constructing-User-Interface-Statecharts-Horrocks/dp/0201342782](http://www.amazon.fr/Constructing-User-Interface-Statecharts-Horrocks/dp/0201342782) - Constructing the User Interface with Statecharts - Ian Horrocks
 * [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/) - draw your FSM
 
-# You use setTimeout feature... but can iFSM use requestAnimationFrame instead?
+# You use setTimeout features... but can iFSM use requestAnimationFrame instead?
 
 Yes! Just include "jquery.dorequesttimeout.js" library instead of "jquery-dotimeout.js" library.
+
+# What is iFSM.compressed.js? 
+
+Actually, none, except that iFSM.compressed.js is the compressed version of iFSM.js. It has been compressed using the google utility : http://closure-compiler.appspot.com/home
+
+After compressing iFSM.js (47.8kb), the new footprint takes 13.6kb.
+
+Do not include iFSM.js and iFSM.compressed.js in the same file!
+
+If you need to do some debug tasks, use the uncompressed version...
 
 # Nothing works :-(
 
