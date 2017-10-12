@@ -32,6 +32,45 @@ If you know nothing about FSM, these following links may help you to better unde
 
 Yes! Just include "jquery.dorequesttimeout.js" library instead of "jquery-dotimeout.js" library.
 
+# How do I get swipe events?
+
+The solution provided here is to use the [touchSwipe](http://labs.rampinteractive.co.uk/touchSwipe/) jquery plugin.
+
+Once included, in the init phase of your iFSM states description, include some code like:
+
+```javascript
+this.myUIObject.swipe({
+//Generic swipe handler for all directions
+  swipeStatus:function(event, phase, direction, distance, duration, fingerCount, fingerData) {
+	$(this).trigger('swipe',
+	{ phase:phase
+	, direction:direction
+	, distance:distance
+	, duration:duration
+	, fingerCount:fingerCount
+	, fingerData:fingerData}
+	);
+  },
+//Default is 75px, set to 0 for demo so any distance triggers swipe
+  threshold:0
+});
+```
+
+Then you can use the defined triggered event "swipe" that will have all the information in the data object like in this example:
+
+```javascript
+swipe:
+{
+  init_function:function(p,e,data){
+    if (!data || !data.fingerData || !data.fingerData[0].end) return;
+    CurrentMouseX = data.fingerData[0].end.x - this.myUIObject.offset().left;
+    CurrentMouseY = data.fingerData[0].end.y - this.myUIObject.offset().top;
+    $('#status').html('mouse position: '+CurrentMouseX+'/'+CurrentMouseY+'<br>swipe: '+data.direction+'/'+data.distance);
+  }
+},
+```
+
+
 # What is iFSM.compressed.js? 
 
 iFSM.compressed.js is the compressed version of iFSM.js. It has been compressed using the google utility : http://closure-compiler.appspot.com/home
