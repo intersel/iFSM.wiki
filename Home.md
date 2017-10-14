@@ -42,7 +42,7 @@ Once included, in the init phase of your iFSM states description, include some c
 this.myUIObject.swipe({
 //Generic swipe handler for all directions
   swipeStatus:function(event, phase, direction, distance, duration, fingerCount, fingerData) {
-	$(this).trigger('swipe',
+	$(this).trigger('doSwipe',
 	{ phase:phase
 	, direction:direction
 	, distance:distance
@@ -59,15 +59,15 @@ this.myUIObject.swipe({
 Then you can use the defined triggered event "swipe" that will have all the information in the data object like in this example:
 
 ```javascript
-swipe:
+doSwipe:
 {
-  init_function:function(p,e,data){
-    if (!data || !data.fingerData || !data.fingerData[0].end) return;
-    CurrentMouseX = data.fingerData[0].end.x - this.myUIObject.offset().left;
-    CurrentMouseY = data.fingerData[0].end.y - this.myUIObject.offset().top;
-    $('#status').html('mouse position: '+CurrentMouseX+'/'+CurrentMouseY+'<br>swipe: '+data.direction+'/'+data.distance);
-  }
-},
+	init_function:function(p,e,data){
+		if (!data || !data.fingerData || !data.fingerData[0].end) return;
+		this.trigger('swipe'+data.phase,data);//trigger event swipestart, swipemove, swipeend, swipecancel
+		this.logConsole( 'DefaultState('+this.currentState+'):swipe:data.phase:'+data.phase );
+	}
+
+}
 ```
 
 
