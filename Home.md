@@ -109,3 +109,7 @@ The log may not be enough detailed then you can set the log level detail with th
 If not, the FSM may have curious behaviour...
 So have a look to verify that you set the id as:
 `<button **id="myButton"**>Click Me</button>`
+
+# My delay on event is not working
+
+The 'how_process_event' to define a delay (as "how_process_event:{delay:1000}") DOES NOT WORK on generic events like 'enterState', 'exitState', 'start', 'exitMachine'....
